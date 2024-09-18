@@ -542,7 +542,7 @@ It's also possible to avoid the need for explicit `copy` of nodes if we copy all
 For an acyclic graph of 4 nodes (A, B, C, D) and 4 edges (arrows):
 ```
 	A → B
-	↓    ↓
+	↓   ↓
 	C → D
 ```
 iteration order can be defined as (see also [illustrations](https://www.geeksforgeeks.org/difference-between-bfs-and-dfs/?ref=next_article)):
