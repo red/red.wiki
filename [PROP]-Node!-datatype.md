@@ -556,6 +556,21 @@ iteration order can be defined as (see also [illustrations](https://www.geeksfor
 - reversed `before` from D: `DBCA` (last A deduplicated)
 
 
+## Copying
+
+Proposed node implementations allow **linking any** node in the system **to any other** node. There's no structure imposed. However we will have sets of nodes forming **separate graphs as logical structures**, e.g. a linked list, or a tree of faces, or a reaction table.
+
+So we will **want to copy** some sets of nodes that we perceive as logically separated. Copying a linked list will likely be most common. 
+
+However, `copy` of a node is like copy of an object: if we copy a set of nodes, they will **still link to the old** (uncopied) nodes. To create a real copy, we **have to reconnect** newly created nodes with each other, but keep as is links to nodes outside the copied set.
+
+How to achieve this copying behavior conveniently for us?
+
+We could **organize** related nodes into a **`graph!`**, and let `copy` of that graph automatically reconnect all its nodes into the new graph. Under the hood such `graph!` could be no more than a `hash!` set of `node!` values. We `append` nodes to it, then `copy` it. It could even keep its nodes in a single array if that makes sense as an optimization (e.g. for CPU cache locality or RAM defragmentation). 
+
+But it doesn't look like nearly enough reason to invent a new datatype. Just a `clone-graph` **routine** should be enough (or more general **`clone` or `replicate`** - there are sometimes use cases for isolating sets of interlinked Red values, most known being Redbin serialization). Unless we find other uses for a `graph!` and justify its existence? 
+
+
 ## Conclusion
 
 **Advantages** of having node datatype as I see them are:
