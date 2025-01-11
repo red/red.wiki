@@ -915,8 +915,8 @@ print replace foo "C" "Red"
 
 # Checking if a word belongs to a function
 
-There's `in obj 'word` for objects, but nothing like that for functions (do we need it?).
+Similar to `in obj 'word` for objects, `in :fun 'word` was implemented as a fast way to check if word is supported by the function (may be useful before calling `apply`).
 
-Some workarounds:
+Some historical workarounds:
 - `:fun = context? bind 'word :fun` (`=` is strict when it comes to functions)
 - `not none? find spec-of :fun 'word`
