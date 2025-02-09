@@ -9,6 +9,8 @@ That is, not written in red
 ### VS-code
 Install from the [Marketplace](https://marketplace.visualstudio.com/items?itemName=red-auto.red), or from VS Code itself: `ctrl+shift+P`, `> ext install red-auto.red`
 
+**WARNING**: At the moment, the extension will fail to start the Red LSP server, due to a bug. There is a [fix PR](https://github.com/red/redlangserver/pull/1) resolving the issue, waiting to be merged.
+
 [Sources](https://github.com/red/VScode-extension)
 
 ### Sublime-text
