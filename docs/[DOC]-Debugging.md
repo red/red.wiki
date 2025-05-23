@@ -26,7 +26,7 @@ system/reactivity/debug?: on
 
 Use the commandline switch `-d` to get a debug build.
 
-See an example of [debugging the red console itself](https://github.com/red/red/wiki/How-to-Debug-__-A-use-case-by-DocKimbel)
+See an example of [debugging the red console itself](https://github.com/red/red/wiki/[DOC]-How-to-Debug-__-A-use-case-by-DocKimbel)
 
 **tl;dr** :
 Use 
@@ -54,6 +54,12 @@ When despite compiling with `-d` option, you get no debug info:
 > Such crash reports usually mean that it crashed inside a system call. Try running it using `strace` and see if you can pinpoint the crashing system call.
 
 https://www.howtoforge.com/linux-strace-command/
+
+
+
+# Debug Viewers
+windows OutputDebugString caller with Red #system, win32 wrap output strings to DebugView++
+[debugview](https://github.com/red/red/wiki/debugview)
 
 # See also:
 
