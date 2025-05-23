@@ -1,4 +1,9 @@
-must be compiled
+[another possibility, compile with -d to enable prints ]
+(https://github.com/red/red/wiki/%5BHOWTO%5D-VID-and-View-(GUI)-hints-and-tips#how-to-pass-data-to-second-window)
+For debugging View apps, compile them with -d instead of -t Windows and run them from CMD. That will redirect the prints to the standard output.
+
+DebugView++ gives you filtering, logs and other niceties,
+  though your script must be compiled
 ```
 needed a real-time debug monitor that listens for win32 OutputDebugStringA r/s, c.
   cGPT suggested https://github.com/CobaltFusion/DebugViewPP version 1.8, 1.5 still 32bit exe available for download
