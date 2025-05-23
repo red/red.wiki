@@ -1,4 +1,5 @@
 must be compiled
+```
 needed a real-time debug monitor that listens for win32 OutputDebugStringA r/s, c.
   cGPT suggested https://github.com/CobaltFusion/DebugViewPP version 1.8, 1.5 still 32bit exe available for download
   it's an opensource intellectual fork of the old ms debugview that stopped working around win7
@@ -63,5 +64,5 @@ forever [wait 9000]
 	; they don't share a console so you can't start from cmd to solve the problem
 	; maybe there's a cleaner way but nobody else seems to notice the problem
 halt
-
+```
 
