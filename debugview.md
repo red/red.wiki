@@ -62,7 +62,8 @@ ctx: context [ ; copy this into your script or change Red/System header & #inclu
    
 ] ; e ctx
 
-probe ctx/log-debug "red-lang debug fired"	;debugview++ adds time, tags line w/exe name, adds newline ^/
+probe ctx/log-debug "red-lang debug fired^@"	;debugview++ adds time, tags line w/exe name, adds newline ^/
+                   ; note ^@ null \0 added, the cast to c-string may not be adding it, would've fixed it if I knew how
 
 forever [wait 9000]  
 	; exe console apps exit very rudely after doing their business
@@ -70,4 +71,5 @@ forever [wait 9000]
 	; maybe there's a cleaner way but nobody else seems to notice the problem
 halt
 ```
+see also the gist with [dbg-echo to outputdebugstring with call](https://gist.github.com/ne1uno/f3c17113f3bf6b342c681b85a6271274#file-dbg-echo-reds)
 
