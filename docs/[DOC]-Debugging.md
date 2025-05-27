@@ -12,6 +12,8 @@ recycle/off (disables Garbage Collector)
 An example of its use is provided by the built `parse-trace`.
 Simply substitute `parse` with `parse-trace` in your code.
 
+[cli & gui example of parse/trace using :callback](https://gist.github.com/ne1uno/44b942855d36c5317a095c59ebd76681#file-parse-red)
+
 ## View / VID / React
 
 dump-face
