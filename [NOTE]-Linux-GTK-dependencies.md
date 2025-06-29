@@ -51,6 +51,20 @@ xbps-install -y glibc-32bit libcurl-32bit gdk-pixbuf-32bit
 sudo pacman -S lib32-gtk3
 ```
 
+### openSUSE
+
+#### 64-bit
+```
+sudo zypper install glibc-32bit libcurl4-32bit libgtk-3-0-32bit libgdk_pixbuf-2_0-0-32bit
+```
+
+### AlmaLinux
+
+#### 64-bit
+```
+sudo dnf install glibc.i686 libcurl.i686 gtk3.i686 gdk-pixbuf2.i686
+```
+
 ### Armbian
 
 Tested on Armbian_22.08.0_Aml_s905l3a_bullseye_5.15.62_server
