@@ -1246,6 +1246,15 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [red-snippets](https://github.com/PDelak/red-snippets) - 
 
 		tags: 
+
+* pepdiz -
+	* [spdraw.red](https://github.com/pepdiz/retro-tools/blob/master/tools/src/spdraw.red) - un programa para facer debuxos draw no speccy
+
+		tags: 
+	* [spspr.red](https://github.com/pepdiz/retro-tools/blob/master/tools/src/spspr.red) - Basic sprite editor mainly for zx spectrum
+
+		tags: 
+
 * PeterWAWood - 
 	* [calculator.red](https://gist.github.com/PeterWAWood/6cca1a238f16429848a3e35f0f49b52a) - A test of Red's native look and feel
 
@@ -1294,6 +1303,11 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [sparks.red](https://gist.github.com/qtxie/2e4bb07205b7c6f92b7ef1b952970641) - 
 
 		tags: 
+* quan-nh - 
+	* [rgit](https://github.com/quan-nh/rgit) - A Git Client written in Red
+
+		tags: 
+
 ## R
 * Rebol2Red - 
 	* [get-random-numbers.red](https://gist.github.com/Rebol2Red/1d0df433bc972ef83b6d6b2673f133af) - GET TRUE RANDOM NUMBERS FROM RANDOM.ORG
