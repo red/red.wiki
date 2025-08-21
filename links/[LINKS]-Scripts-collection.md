@@ -536,11 +536,6 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: 
 
-* hinjolicious -
-	* [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
-
-		tags: curry, currying, partial applications
-
 * haolloyin - 
 	* [red-notes](https://github.com/haolloyin/red-notes) - Learning notes about Red programming language.
 
@@ -579,6 +574,12 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [retris](https://gitlab.com/hiiamboris/retris) - RED-lang Tetris game Demo
 
 		tags:
+
+* hinjolicious -
+	* [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
+
+		tags: curry, currying, partial applications
+
 * honix - 
 	* [circle-done.red](https://gist.github.com/honix/76a9cffc1b7bf5804ed9d854e33bca55) - 
 
