@@ -71,10 +71,6 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags:
 
-* Currying in Red -
-	* [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
-
-		tags: curry, currying, partial applications
  
 * Cybarite - 
 	* [Duplicate-Directory.Red](https://gist.github.com/Cybarite/2bdaef12e256b9add8e77319687b97d3) - Duplicate-Directory
@@ -539,6 +535,12 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [lines](https://github.com/hako/lines) - station: A simple clone of the Lines tube status app written in the Red Programming Language.
 
 		tags: 
+
+* hinjolicious -
+	* [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
+
+		tags: curry, currying, partial applications
+
 * haolloyin - 
 	* [red-notes](https://github.com/haolloyin/red-notes) - Learning notes about Red programming language.
 
