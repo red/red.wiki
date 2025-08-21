@@ -68,10 +68,12 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 		tags: 
 * cromo - 
 	* [red-horizon](https://github.com/cromo/red-horizon) - Personal exploration of the Red programming language http://www.red-lang.org/
+
 		tags:
 
 * Currying in Red -
 	* [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
+
 		tags: curry, currying, partial applications
  
 * Cybarite - 
