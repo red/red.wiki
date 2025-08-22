@@ -1182,6 +1182,19 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [red-tools](https://github.com/nickkoro02/red-tools) - A small collection of tools/APIs written in Red
 
 		tags: 
+* NjinN - 
+	* [ChineseSlice](https://github.com/NjinN/Recode/tree/master/Red/ChineseSlice) - 
+
+		tags: 
+	* [FlappyBird](https://github.com/NjinN/Recode/tree/master/Red/flappyBird) - Flappy Bird game in Red with audio (Windows)
+
+		tags: 
+	* [Gobang](https://github.com/NjinN/Recode/tree/master/Red/gobang) - 
+
+		tags: 
+	* [MP3Player](https://github.com/NjinN/Recode/tree/master/Red/mp3player) - 
+
+		tags: 
 * nmartinet - 
 	* [exceedingly-well-Red](https://github.com/nmartinet/exceedingly-well-Red) - Red tests & experiments
 
