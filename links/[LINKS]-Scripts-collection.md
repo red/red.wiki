@@ -482,6 +482,9 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [split.red](https://gist.github.com/greggirwin/66d7c6892fc310097cd91ab354189542) - An updated `split` function for Red
 
 		tags: 
+	* [red-split](https://github.com/greggirwin/red-split) - `split` function R&D repository
+
+		tags: 
 	* [string-conversion-table-gen.red](https://gist.github.com/greggirwin/2dd03d8abdfc6d6c42500294264a5b10) - Red string conversion table generator
 
 		tags: 
@@ -769,6 +772,10 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [RS-fossil-mirror](https://github.com/kealist/RS-fossil-mirror) - [generally broken] Mirror of the Fossil repositories that were hosted at http://red.esperconsultancy.nl
 
 		tags: 
+	* [RedMezzanines](https://github.com/kealist/RedMezzanines) - old mezzanines collection from @greggirwin
+
+		tags: 
+
 * kenhancoder - 
 	* [red_training](https://github.com/kenhancoder/red_training) - 对Red语言的学习
 
