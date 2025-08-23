@@ -243,6 +243,10 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: 
 ## E
+* earl - 
+	* [triangle.reds](https://gist.github.com/earl/d3b0e5c6fdbc4f19ff7a) - Canonical OpenGL triangle demo written using Red/System
+
+		tags: 
 * eranws - 
 	* [red-false](https://github.com/eranws/red-false) - a compiler for FALSE language written in Red (in less than 50 lines of code)
 
@@ -600,6 +604,10 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: 
 	* [time.red](https://gist.github.com/honix/261bfad3b1524a97440277e743186921) - 
+
+		tags: 
+* hostilefork - 
+	* [dungeon.red](https://github.com/hostilefork/teenage-coding/blob/master/DUNGEON/dungeon.red) - Dungeon 3D maze in ASCII art
 
 		tags: 
 * hyzwhu - 
