@@ -578,6 +578,9 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [red-elastic-ui](https://codeberg.org/hiiamboris/red-elastic-ui) - A simple UI resizer for View subsystem
 
 		tags: GUI
+	* [red-formatting](https://github.com/hiiamboris/red-formatting) - Red formatting functions and dialect design experiments
+
+		tags:
 	* [red-pure-fun](https://codeberg.org/hiiamboris/red-pure-fun) - Purely functional DSL for Red
 
 		tags:
