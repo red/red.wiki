@@ -43,6 +43,10 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: math
 ## B
+* bazub/vazub - 
+	* [rosetta-red](https://codeberg.org/bazub/rosetta-red) - Rosetta Code Solutions - Red
+
+		tags: 
 * BeardPower - 
 	* [deferred-test.red](https://gist.github.com/BeardPower/5725e81e13a2890115362bdf730cbf14) - Circle-Bench
 
@@ -264,6 +268,13 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [Code](https://github.com/freered/Code) - Community place for sharing scripts
 
 		tags: 
+* Frizzus - 
+	* [RedBackFiles](https://codeberg.org/Frizzus/RedBackFiles) - RedBackfile is made to get forgotten backup files on web servers
+
+		tags: 
+	* [dictofuscation_red](https://codeberg.org/Frizzus/dictofuscation_red) - an exercise in understanding algorithms and writing 'Red' code
+
+		tags: 
 * fvanzeveren - 
 	* [assert-change.red](https://gist.github.com/fvanzeveren/2a23d0af2b443d87dbe28ca15e74c72c) - Demo of assertion framework usage to test my RED implementation of 'change rebol function
 
@@ -287,6 +298,10 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: 
 	* [red-topaz-parse](https://github.com/giesse/red-topaz-parse) - Port of Topaz' PARSE function to Red
+
+		tags: 
+* gor77 - 
+	* [Experiments-in-Red](https://codeberg.org/gor77/Experiments-in-Red) - 
 
 		tags: 
 * greggirwin - 
@@ -548,7 +563,52 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: 
 * hiiamboris - 
-	* [a+v.red](https://gitlab.com/hiiamboris/red-junk/tree/master/a+v) - `composite` func overdose, with purpose: to automatically hook an external audio track for any video file played
+	* [red-demos](https://codeberg.org/hiiamboris/red-demos) - Small demo apps
+
+		tags: 
+	* [red-view-test-system](https://codeberg.org/hiiamboris/red-view-test-system) - Test system for View subsystem
+
+		tags: 
+	* [red-elastic-ui](https://codeberg.org/hiiamboris/red-elastic-ui) - A simple UI resizer for View subsystem
+
+		tags: GUI
+	* [red-codex](https://codeberg.org/hiiamboris/red-codex) - Red language source code exploration utility
+
+		tags: 
+	* [red-spaces](https://codeberg.org/hiiamboris/red-spaces) - Cross-platform vector GUI library
+
+		tags: GUI Draw portable
+	* [red-common](https://codeberg.org/hiiamboris/red-common) - Useful functions library
+
+		tags: mezzanines functions
+	* [red-cli](https://codeberg.org/hiiamboris/red-cli) - CLI library
+
+		tags: CLI command-line
+	* [reddo](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddo) - Evaluate Red code from commandline
+
+		tags: 
+	* [reddl](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddl) - Automates download of pre-compiled Red binaries
+
+		tags: 
+	* [RedBuild & RedBuildGUI](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/redbuild) - CLI and GUI tools to easily build Red from sources
+
+		tags: 
+	* [Parse tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/parse) - Parse tool: command line interface to Parse
+
+		tags: 
+	* [mapconv](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/mapconv) - The tool to convert #() to #[] and vice versa
+
+		tags: 
+	* [Inline tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/inline) - The tool you need to compile scripts with multiple dependencies
+
+		tags: 
+	* [grab](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/grab) - Command-line Screen Grabber
+
+		tags: 
+	* [bmatch](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/bmatch) - Brackets matching detector for Red scripts
+
+		tags: 
+	* [a+v.red](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/a+v) - tool to automatically hook an external audio track for any video file played
 
 		tags: 
 	* [arity.red](https://gist.github.com/hiiamboris/5f85edba139fc88a5eb0ee9b7b30bc6b) - get arity of any word or path
@@ -575,10 +635,10 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [piping.red](https://gist.github.com/hiiamboris/5562870578207b120032700ca3566f3f) - `func . func . func` piping dialect
 
 		tags: 
-	* [red-pure-fun](https://github.com/hiiamboris/red-pure-fun) - Purely functional DSL for Red
+	* [red-pure-fun](https://codeberg.org/hiiamboris/red-pure-fun) - Purely functional DSL for Red
 
 		tags:
-	* [retris](https://gitlab.com/hiiamboris/retris) - RED-lang Tetris game Demo
+	* [retris](https://codeberg.org/hiiamboris/retris) - Tetris game Demo
 
 		tags:
 
@@ -1013,6 +1073,10 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: 
 	* [seqchart](https://github.com/mahengyang/seqchart) - 时序图生成工具
+
+		tags: 
+* manuelcaeiro - 
+	* [shakespeare-insults-generator](https://codeberg.org/manuelcaeiro/shakespeare-insults-generator) - A Shakespearean insults generator for kids in Redlang
 
 		tags: 
 * maximvl - 
@@ -1552,6 +1616,10 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [redscripts](https://github.com/StephaneVeneri/redscripts) - 
 
 		tags: 3dviewer
+* Sunanda - 
+	* [Red-and-Rebol](https://codeberg.org/Sunanda/Red-and-Rebol) - Utilities that may be of use to Red or Rebol developers
+
+		tags: 
 ## T
 * tentamen - 
 	* [twitter-logo.red](https://github.com/tentamen/drawing/blob/master/twitter-logo.red) - Twitter Logo
