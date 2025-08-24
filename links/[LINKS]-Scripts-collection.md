@@ -563,55 +563,61 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: 
 * hiiamboris - 
-	* [red-demos](https://codeberg.org/hiiamboris/red-demos) - Small demo apps
+	* [red-cli](https://codeberg.org/hiiamboris/red-cli) - CLI library
+
+		tags: CLI command-line
+	* [red-codex](https://codeberg.org/hiiamboris/red-codex) - Red language source code exploration utility
 
 		tags: 
-	* [red-view-test-system](https://codeberg.org/hiiamboris/red-view-test-system) - Test system for View subsystem
+	* [red-common](https://codeberg.org/hiiamboris/red-common) - Useful functions library
+
+		tags: mezzanines functions
+	* [red-demos](https://codeberg.org/hiiamboris/red-demos) - Small demo apps
 
 		tags: 
 	* [red-elastic-ui](https://codeberg.org/hiiamboris/red-elastic-ui) - A simple UI resizer for View subsystem
 
 		tags: GUI
-	* [red-codex](https://codeberg.org/hiiamboris/red-codex) - Red language source code exploration utility
+	* [red-pure-fun](https://codeberg.org/hiiamboris/red-pure-fun) - Purely functional DSL for Red
 
-		tags: 
+		tags:
 	* [red-spaces](https://codeberg.org/hiiamboris/red-spaces) - Cross-platform vector GUI library
 
 		tags: GUI Draw portable
-	* [red-common](https://codeberg.org/hiiamboris/red-common) - Useful functions library
-
-		tags: mezzanines functions
-	* [red-cli](https://codeberg.org/hiiamboris/red-cli) - CLI library
-
-		tags: CLI command-line
-	* [reddo](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddo) - Evaluate Red code from commandline
+	* [red-view-test-system](https://codeberg.org/hiiamboris/red-view-test-system) - Test system for View subsystem
 
 		tags: 
-	* [reddl](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddl) - Automates download of pre-compiled Red binaries
+	* [retris](https://codeberg.org/hiiamboris/retris) - Tetris game Demo
+
+		tags:
+	* [a+v.red](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/a+v) - tool to automatically hook an external audio track for any video file played
 
 		tags: 
-	* [RedBuild & RedBuildGUI](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/redbuild) - CLI and GUI tools to easily build Red from sources
-
-		tags: 
-	* [Parse tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/parse) - Parse tool: command line interface to Parse
-
-		tags: 
-	* [mapconv](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/mapconv) - The tool to convert #() to #[] and vice versa
-
-		tags: 
-	* [Inline tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/inline) - The tool you need to compile scripts with multiple dependencies
-
-		tags: 
-	* [grab](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/grab) - Command-line Screen Grabber
+	* [arity.red](https://gist.github.com/hiiamboris/5f85edba139fc88a5eb0ee9b7b30bc6b) - get arity of any word or path
 
 		tags: 
 	* [bmatch](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/bmatch) - Brackets matching detector for Red scripts
 
 		tags: 
-	* [a+v.red](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/a+v) - tool to automatically hook an external audio track for any video file played
+	* [grab](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/grab) - Command-line Screen Grabber
 
 		tags: 
-	* [arity.red](https://gist.github.com/hiiamboris/5f85edba139fc88a5eb0ee9b7b30bc6b) - get arity of any word or path
+	* [Inline tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/inline) - The tool you need to compile scripts with multiple dependencies
+
+		tags: 
+	* [mapconv](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/mapconv) - The tool to convert #() to #[] and vice versa
+
+		tags: 
+	* [Parse tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/parse) - Parse tool: command line interface to Parse
+
+		tags: 
+	* [RedBuild & RedBuildGUI](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/redbuild) - CLI and GUI tools to easily build Red from sources
+
+		tags: 
+	* [reddl](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddl) - Automates download of pre-compiled Red binaries
+
+		tags: 
+	* [reddo](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddo) - Evaluate Red code from commandline
 
 		tags: 
 	* [benchcollect.red](https://gist.github.com/hiiamboris/a624c3d767dfe4e4ed20f23bc96433ff) - A `collect` mezzanine variant of improved performance and RAM footprint
@@ -629,18 +635,9 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [dot-chaining.red](https://gist.github.com/hiiamboris/367b517bd3fead4a50a861dc37da97df) - chain expressions with a dot to make them more readable!
 
 		tags: 
-	* [glob.red](https://gitlab.com/hiiamboris/red-junk/tree/master/glob) - list files recursively  with a pattern
-
-		tags: 
 	* [piping.red](https://gist.github.com/hiiamboris/5562870578207b120032700ca3566f3f) - `func . func . func` piping dialect
 
 		tags: 
-	* [red-pure-fun](https://codeberg.org/hiiamboris/red-pure-fun) - Purely functional DSL for Red
-
-		tags:
-	* [retris](https://codeberg.org/hiiamboris/retris) - Tetris game Demo
-
-		tags:
 
 * hinjolicious -
 	* [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
