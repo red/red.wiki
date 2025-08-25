@@ -569,83 +569,11 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [red-notes](https://github.com/haolloyin/red-notes) - Learning notes about Red programming language.
 
 		tags: 
-* hiiamboris - 
-	* [red-cli](https://codeberg.org/hiiamboris/red-cli) - CLI library
-
-		tags: CLI command-line
-	* [red-codex](https://codeberg.org/hiiamboris/red-codex) - Red language source code exploration utility
-
-		tags: 
-	* [red-common](https://codeberg.org/hiiamboris/red-common) - Useful functions library
-
-		tags: mezzanines functions
-	* [red-demos](https://codeberg.org/hiiamboris/red-demos) - Small demo apps
-
-		tags: 
-	* [red-elastic-ui](https://codeberg.org/hiiamboris/red-elastic-ui) - A simple UI resizer for View subsystem
-
-		tags: GUI
-	* [red-formatting](https://github.com/hiiamboris/red-formatting) - Red formatting functions and dialect design experiments
-
-		tags:
-	* [red-pure-fun](https://codeberg.org/hiiamboris/red-pure-fun) - Purely functional DSL for Red
-
-		tags:
-	* [red-spaces](https://codeberg.org/hiiamboris/red-spaces) - Cross-platform vector GUI library
-
-		tags: GUI Draw portable
-	* [red-view-test-system](https://codeberg.org/hiiamboris/red-view-test-system) - Test system for View subsystem
-
-		tags: 
-	* [Red Inspector](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/red-inspector.red) - A GUI tool to browse current interpreter's state
-
-		tags:
-	* [Spaces Console](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/console) - Experimental Spaces-based paragraph-oriented GUI console replacement
-
-		tags:
-	* [VID/S Polygon](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/vids-polygon.red) - A livecoding tool to experiment with various VID/S layouts
-
-		tags:
-	* [Red Mark](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/redmark.red) - World's smallest markdown viewer
-
-		tags:
-	* [SVG Browser](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/svg-browser.red) - A testing GUI for the SVG decoder
-
-		tags:
-	* [ParSEE](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/parsee.red) - Parsing flow visual analysis tool
-
-		tags:
-	* [retris](https://codeberg.org/hiiamboris/retris) - Tetris game Demo
-
-		tags:
+* hiiamboris -
 	* [a+v.red](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/a+v) - tool to automatically hook an external audio track for any video file played
 
 		tags: 
 	* [arity.red](https://gist.github.com/hiiamboris/5f85edba139fc88a5eb0ee9b7b30bc6b) - get arity of any word or path
-
-		tags: 
-	* [bmatch](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/bmatch) - Brackets matching detector for Red scripts
-
-		tags: 
-	* [grab](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/grab) - Command-line Screen Grabber
-
-		tags: 
-	* [Inline tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/inline) - The tool you need to compile scripts with multiple dependencies
-
-		tags: 
-	* [mapconv](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/mapconv) - The tool to convert #() to #[] and vice versa
-
-		tags: 
-	* [Parse tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/parse) - Parse tool: command line interface to Parse
-
-		tags: 
-	* [RedBuild & RedBuildGUI](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/redbuild) - CLI and GUI tools to easily build Red from sources
-
-		tags: 
-	* [reddl](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddl) - Automates download of pre-compiled Red binaries
-
-		tags: 
-	* [reddo](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddo) - Evaluate Red code from commandline
 
 		tags: 
 	* [benchcollect.red](https://gist.github.com/hiiamboris/a624c3d767dfe4e4ed20f23bc96433ff) - A `collect` mezzanine variant of improved performance and RAM footprint
@@ -660,13 +588,84 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [benchmap.red](https://gist.github.com/hiiamboris/91f1dd05058b6c1eb7d0299befd34bde) - 
 
 		tags: 
+	* [bmatch](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/bmatch) - Brackets matching detector for Red scripts
+
+		tags: 
 	* [dot-chaining.red](https://gist.github.com/hiiamboris/367b517bd3fead4a50a861dc37da97df) - chain expressions with a dot to make them more readable!
+
+		tags: 
+	* [grab](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/grab) - Command-line Screen Grabber
+
+		tags: 
+	* [Inline tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/inline) - The tool you need to compile scripts with multiple dependencies
+
+		tags: 
+	* [mapconv](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/mapconv) - The tool to convert #() to #[] and vice versa
+
+		tags: 
+	* [ParSEE](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/parsee.red) - Parsing flow visual analysis tool
+
+		tags:
+	* [Parse tool](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/parse) - Parse tool: command line interface to Parse
 
 		tags: 
 	* [piping.red](https://gist.github.com/hiiamboris/5562870578207b120032700ca3566f3f) - `func . func . func` piping dialect
 
 		tags: 
+	* [RedBuild & RedBuildGUI](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/redbuild) - CLI and GUI tools to easily build Red from sources
 
+		tags: 
+	* [red-cli](https://codeberg.org/hiiamboris/red-cli) - CLI library
+
+		tags: CLI command-line
+	* [red-codex](https://codeberg.org/hiiamboris/red-codex) - Red language source code exploration utility
+
+		tags: 
+	* [red-common](https://codeberg.org/hiiamboris/red-common) - Useful functions library
+
+		tags: mezzanines functions
+	* [red-demos](https://codeberg.org/hiiamboris/red-demos) - Small demo apps
+
+		tags: 
+	* [reddl](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddl) - Automates download of pre-compiled Red binaries
+
+		tags: 
+	* [reddo](https://codeberg.org/hiiamboris/red-cli/src/branch/master/mockups/reddo) - Evaluate Red code from commandline
+
+		tags: 
+	* [red-elastic-ui](https://codeberg.org/hiiamboris/red-elastic-ui) - A simple UI resizer for View subsystem
+
+		tags: GUI
+	* [red-formatting](https://github.com/hiiamboris/red-formatting) - Red formatting functions and dialect design experiments
+
+		tags:
+	* [Red Inspector](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/red-inspector.red) - A GUI tool to browse current interpreter's state
+
+		tags:
+	* [Red Mark](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/redmark.red) - World's smallest markdown viewer
+
+		tags:
+	* [red-pure-fun](https://codeberg.org/hiiamboris/red-pure-fun) - Purely functional DSL for Red
+
+		tags:
+	* [red-spaces](https://codeberg.org/hiiamboris/red-spaces) - Cross-platform vector GUI library
+
+		tags: GUI Draw portable
+	* [red-view-test-system](https://codeberg.org/hiiamboris/red-view-test-system) - Test system for View subsystem
+
+		tags: 
+	* [retris](https://codeberg.org/hiiamboris/retris) - Tetris game Demo
+
+		tags:
+	* [Spaces Console](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/console) - Experimental Spaces-based paragraph-oriented GUI console replacement
+
+		tags:
+	* [SVG Browser](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/svg-browser.red) - A testing GUI for the SVG decoder
+
+		tags:
+	* [VID/S Polygon](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/vids-polygon.red) - A livecoding tool to experiment with various VID/S layouts
+
+		tags:
 * hinjolicious -
 	* [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
 
