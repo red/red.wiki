@@ -597,6 +597,24 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [red-view-test-system](https://codeberg.org/hiiamboris/red-view-test-system) - Test system for View subsystem
 
 		tags: 
+	* [Red Inspector](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/red-inspector.red) - A GUI tool to browse current interpreter's state
+
+		tags:
+	* [Spaces Console](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/console) - Experimental Spaces-based paragraph-oriented GUI console replacement
+
+		tags:
+	* [VID/S Polygon](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/vids-polygon.red) - A livecoding tool to experiment with various VID/S layouts
+
+		tags:
+	* [Red Mark](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/redmark.red) - World's smallest markdown viewer
+
+		tags:
+	* [SVG Browser](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/svg-browser.red) - A testing GUI for the SVG decoder
+
+		tags:
+	* [ParSEE](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/parsee.red) - Parsing flow visual analysis tool
+
+		tags:
 	* [retris](https://codeberg.org/hiiamboris/retris) - Tetris game Demo
 
 		tags:
