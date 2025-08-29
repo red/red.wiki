@@ -639,6 +639,9 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [red-formatting](https://github.com/hiiamboris/red-formatting) - Red formatting functions and dialect design experiments
 
 		tags:
+	* [Red ICU data](https://codeberg.org/hiiamboris/red-icu-data/) - Scripts for ICU (international organization for unicode) data extraction for L10N work
+
+		tags:
 	* [Red Inspector](https://codeberg.org/hiiamboris/red-spaces/src/branch/master/programs/red-inspector.red) - A GUI tool to browse current interpreter's state
 
 		tags:
