@@ -1347,10 +1347,6 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: 
 ## P
-* patchank - 
-	* [bluemix-material](https://github.com/patchank/bluemix-material) - Bluemix Materials
-
-		tags: 
 * pbaille - 
 	* [metarules.red](https://gist.github.com/pbaille/356ecda94edc9d40feb6bfc76e4d1b6d) - meta rules
 
