@@ -1623,10 +1623,6 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [ipv4.hs](https://gist.github.com/soops/2d5332260d30fe4b29eb) - ipv4 parsers in a few languages
 
 		tags: 
-* southwolf - 
-	* [redProgrammingLanguage](https://github.com/southwolf/redProgrammingLanguage) - 
-
-		tags: 
 * spinningarrow - 
 	* [scratchpad](https://github.com/spinningarrow/scratchpad) - Messing around.
 
