@@ -1887,10 +1887,6 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [rebol-core-user-guide-23-cn](https://github.com/xtyxtyx/rebol-core-user-guide-23-cn) - 
 
 		tags: 
-* xurtis - 
-	* [comp-config](https://github.com/xurtis/comp-config) - Python based config and install tool to speed up installing new systems
-
-		tags: 
 ## Y
 * Y2J2142 - 
 	* [red-integrals](https://github.com/Y2J2142/red-integrals) - 
