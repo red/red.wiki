@@ -674,6 +674,11 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 
 		tags: curry, currying, partial applications
 
+	* [red-pipe-map](https://github.com/hinjolicious/red-pipe-map) - Piping (Pipelining) and Mapping library. Chainable mapping, seamless pipe and map mixing using |> symbol for piping and ==> symbol for mapping.
+
+		tags: pip, piping, pipelining, map, mapping
+
+
 * honix - 
 	* [circle-done.red](https://gist.github.com/honix/76a9cffc1b7bf5804ed9d854e33bca55) - 
 
