@@ -64,7 +64,7 @@ The events supported by the port depends on the type of the port.
 | FILE              | yes  | yes   | yes     | no     | yes   | yes |
 
 ## Using Ports
-An AWAKE handler function must be provided to process the callback events. Each time you perform an asynchronous action, you'll get a callback event once it's finished. 
+An AWAKE handler function must be provided to process the port events. Each time you perform an asynchronous action, you'll get an corresponding event once it's finished. Those events are the only way to know whether the actions are finished or error.
 
 Here is an example of a server and a client that send a small message back and forth. Both the sides use asynchronous I/O. A TLS version is [here](https://github.com/red/red/wiki/%5BDraft%5D-TLS-port). 
 
@@ -76,17 +76,17 @@ print "Ping pong server"
 server: open tcp://:8083
 
 server/awake: func [event /local client] [
-    if event/type = 'accept [
-        client: event/port
-        client/awake: func [event] [
+    if event/type = 'accept [                  ;; a client connected
+        client: event/port                     ;; fetch client port
+        client/awake: func [event] [           ;; setup client's awake handle
             switch event/type [
-                read [
+                read [                         ;; read from client
                     print ["Client said:" to-string event/port/data]
-                    insert event/port "pong!"
+                    insert event/port "pong!"  ;; writing data to client
                 ]
-                wrote [
+                wrote [                        ;; data is wrote
                     print "Server sent pong to client"
-                    copy event/port
+                    copy event/port            ;; reading data from client
                 ]
             ]
         ]
@@ -101,7 +101,7 @@ wait server
 
 Here is the client. It sends a ping to the server, then waits to get a pong reply back. When it does, it sends another ping. The ping-pong repeats several times, then stops.
 
-Here, it pings 50 times, but feel free to try larger numbers.
+It pings 50 times, but feel free to try larger numbers.
 ```
 print "Ping pong client"
 
@@ -148,7 +148,7 @@ client/awake: func [event /local port] [
 ```
 
 ## Waiting on a Port
-A program synchronize with the port by using the WAIT function. 
+Synchronize with the port by using the WAIT function. 
 
 * You can wait on a single port or a block of ports. `WAIT` will return either after **all the ports were closed** or timeout.
 
@@ -182,7 +182,7 @@ forever [
 ]
 ```
 
-When using ports in view, we don't have to use `wait` explicitly. The event loop in view will also handle I/O events.
+When using ports in view, we don't need to use `wait` explicitly. The event loop in view will also handle I/O events.
 
 Here is an example by using file port to copy file.
 
