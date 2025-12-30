@@ -6,15 +6,17 @@ Wikis are wonderful and terrible things. Easy to add and update content, but not
 ***
 <table>
   <tr valign="middle">
-    <th width="25%">Getting Started</th>
-    <th width="25%">Documentation</th>
-    <th width="25%">Community</th>
-    <th width="25%">About Red</th>
+    <th width="20%">Getting Started</th>
+    <th width="20%">Documentation</th>
+    <th width="20%">Community</th>
+    <th width="20%">Robots</th>
+    <th width="20%">About Red</th>
   </tr>
   <tr align="middle">
     <td>[[/images/start.png]]</td>
     <td>[[/images/Documentation.png]]</td>
     <td>[[/images/community.png]]</td>
+    <td>🤖</td>
     <td>[[/images/about.png]]</td>
   </tr>
 
@@ -22,6 +24,7 @@ Wikis are wonderful and terrible things. Easy to add and update content, but not
     <td><a href="https://www.red-lang.org/p/getting-started.html">Getting Started</a></td>
     <td><a href="https://www.red-lang.org/p/documentation.html">Documentation</a></td>
     <td><a href="https://github.com/red/red/wiki/%5BLINKS%5D-Gitter-Room-Index">Community</a></td>
+    <td><a href=https://ask.lang.red/>AI chatbot</a><br>and <a href=https://search.lang.red/>Search</a></td>
     <td><a href="https://www.red-lang.org/p/about.html">About Red</a></td>
   </tr>
   
@@ -41,12 +44,19 @@ Red has a fast growing, diverse, and friendly global community.<br> Have a look 
 </td>
     
 <td valign="top">
+We have our own search engine indexing Red and Rebol data, as well as <i>Red/Sensei</i> - a dedicated LLM-powered digital assistant<sup>*</sup> armed with the latest Red knowledge who speaks most human languages!
+</td>
+  
+<td valign="top">
 Red’s ambitious goal is to build the world’s first full-stack language, from the system level (like C), through high-level scripting, and on to metaprogramming. All in a self-contained toolchain.
 </td>
   
 </tr>
 
 </table>
+
+<sup>*</sup>&ensp;Be aware please that the LLM is currently not specifically trained with Red knowledge, so it has a higher hallucination rate with Red than with commonly known programming languages. Given that, it is still a highly valuable tool when its limitations are acknowledged.
+
 
 ____
 *Note: only the Red team is allowed to make changes to this page, all direct changes by third-parties will be rolled-back.*
