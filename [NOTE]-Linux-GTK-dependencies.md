@@ -58,7 +58,7 @@ sudo pacman -S lib32-gtk3
 sudo zypper install glibc-32bit libcurl4-32bit libgtk-3-0-32bit libgdk_pixbuf-2_0-0-32bit
 ```
 
-### AlmaLinux
+### AlmaLinux 9 (v10 has no 32-bit support anymore)
 
 #### 64-bit
 ```
