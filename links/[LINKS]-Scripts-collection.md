@@ -2,6 +2,8 @@
 
 This is a collection of links to Red and Red/System scripts. It is intended as a generic, NOT curated, NOT "endorsed" but very useful list. The more links it has the better it is. If you have a script that you want to share please do not hesitate to add it here, and do not forget to add meaningful tags so searching for a script becomes easier. Please, keep this list sorted.
 
+AI-generated scripts/libraries must have an `AI` tag listed.
+
 [0](#0) [_](#_) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
 ## 0
@@ -38,6 +40,16 @@ This is a collection of links to Red and Red/System scripts. It is intended as a
 	* [RedIDE.red](https://gist.github.com/AlexanderBaggett/20ed905f7e77a30dab9cff0add62fa2b) - Red IDE
 
 		tags: view , vid
+* ANLACO - 
+	* [QTorres](https://github.com/anlaco/QTorres) - LabVIEW open source construido sobre Red-Lang
+
+		tags: AI
+	* [redpm](https://github.com/anlaco/redpm) - A simple package manager for Red language. Like npm or pip, but for Red
+
+		tags: AI
+	* [Red-Serial](https://github.com/anlaco/Red-Serial) - A cross-platform serial port communication library for Red, inspired by PySerial
+
+		tags: AI
 * AresAndy - 
 	* [red-examples](https://github.com/AresAndy/red-examples) - Code examples for the Red programming language
 
