@@ -690,6 +690,10 @@ AI-generated scripts/libraries must have an `AI` tag listed.
 
 		tags: pip, piping, pipelining, map, mapping
 
+	* [tourbillon-watch-widget](https://gist.github.com/hinjolicious/51373238dbd91d7ee567a1c62adaaed5#file-tourbillon-watch-widget-red) - Tourbillon Watch Desktop Widget for Windows 8+
+
+		tags: AI
+
 
 * honix - 
 	* [circle-done.red](https://gist.github.com/honix/76a9cffc1b7bf5804ed9d854e33bca55) - 
