@@ -1449,7 +1449,7 @@ AI-generated scripts/libraries must have an `AI` tag listed.
 
 ## R
 * ralfwenske - 
-	* [get-random-numbers.red](https://github.com/ralfwenske/report-generator) - A Red module that generates multi-page A4 PDF reports with mixed text and table content, ready for printing via CUPS/lpr
+	* [report generator](https://github.com/ralfwenske/report-generator) - A Red module that generates multi-page A4 PDF reports with mixed text and tables
 
 		tags: AI
 * Rebol2Red - 
