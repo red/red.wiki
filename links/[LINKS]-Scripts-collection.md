@@ -682,17 +682,21 @@ AI-generated scripts/libraries must have an `AI` tag listed.
 
 		tags:
 * hinjolicious -
-	* [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
+	* [Functional Programming Library](https://github.com/hinjolicious/functional) - pipe, map, filter, fold (reduce), group, transpose, zip, list-comprehension, curry, partial function application, chunk, flatten, range, slice, splice, etc.
+
+		tags: pipe, map, filter, fold (reduce), group, transpose, zip, list-comprehension, curry, partial function application, chunk, flatten, range, slice, splice
+
+	* (Obsolete!) [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
 
 		tags: curry, currying, partial applications
 
-	* [red-pipe-map](https://github.com/hinjolicious/red-pipe-map) - Piping (Pipelining) and Mapping library. Chainable mapping, seamless pipe and map mixing using |> symbol for piping and ==> symbol for mapping.
+	* (Obsolete!) [red-pipe-map](https://github.com/hinjolicious/red-pipe-map) - Piping (Pipelining) and Mapping library. Chainable mapping, seamless pipe and map mixing using |> symbol for piping and ==> symbol for mapping.
 
 		tags: pip, piping, pipelining, map, mapping
 
 	* [tourbillon-watch-widget](https://gist.github.com/hinjolicious/51373238dbd91d7ee567a1c62adaaed5#file-tourbillon-watch-widget-red) - Tourbillon Watch Desktop Widget for Windows 8+
 
-		tags: AI
+		tags: watch, clock, desktop, widget
 
 
 * honix - 
