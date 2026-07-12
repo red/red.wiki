@@ -682,9 +682,17 @@ AI-generated scripts/libraries must have an `AI` tag listed.
 
 		tags:
 * hinjolicious -
-	* [Functional Programming Library](https://github.com/hinjolicious/functional) - pipe, map, filter, fold (reduce), group, transpose, zip, list-comprehension, curry, partial function application, chunk, flatten, range, slice, splice, etc.
+	* [Functional Programming Library for Red Language](https://github.com/hinjolicious/functional) - pipe, map, filter, fold (reduce), group, transpose, zip, list-comprehension, curry, partial function application, chunk, flatten, range, slice, splice, etc.
 
 		tags: pipe, map, filter, fold (reduce), group, transpose, zip, list-comprehension, curry, partial function application, chunk, flatten, range, slice, splice
+
+	* [Statistical Library for Red Language (mostly descriptive statistics)](https://github.com/hinjolicious/statistics) - 
+
+		tags: minimum, maximum, range, count, sum, mean, median, mode, modes, stddev, variance, mid-range, Q1, Q2, Q3, IQR, outliers, sum-square, MAD, RMS, SE-mean, skewness, kurtosis,kurtosis-excess, CV, RSD, Gini, freq-dist, top-freq, etc.
+
+	* [Generic Plotting Library for Red Language](https://github.com/hinjolicious/plotter) - 
+
+		tags: plot, plotting, chart, regression, histogram, line-chart, scatter-chart, etc.
 
 	* (Obsolete!) [red-curry](https://github.com/hinjolicious/red-curry) - General currying function with multiple arguments, skipping arguments, refinements handling, etc.
 
