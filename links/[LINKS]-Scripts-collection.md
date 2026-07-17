@@ -682,6 +682,10 @@ AI-generated scripts/libraries must have an `AI` tag listed.
 
 		tags:
 * hinjolicious -
+	* [Rosetta Code Task Implementations](https://rosettacode.org/wiki/Special:Contributions/Hinjolicious) - A collections of my task implementations in Red language.
+
+		tags: rosetta code
+
 	* [Functional Programming Library for Red Language](https://github.com/hinjolicious/functional) - pipe, map, filter, fold (reduce), group, transpose, zip, list-comprehension, curry, partial function application, chunk, flatten, range, slice, splice, etc.
 
 		tags: pipe, map, filter, fold (reduce), group, transpose, zip, list-comprehension, curry, partial function application, chunk, flatten, range, slice, splice
