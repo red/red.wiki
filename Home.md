@@ -44,7 +44,7 @@ Red has a fast growing, diverse, and friendly global community.<br> Have a look 
 </td>
     
 <td valign="top">
-We have our own search engine indexing Red and Rebol data, as well as <i>Red/Sensei</i> - a dedicated LLM-powered digital assistant armed with the latest Red knowledge who speaks most human languages! It's also available [as a skill](https://ask.lang.red/assets/SKILL.md) for external agents.
+We have our own search engine indexing Red and Rebol data, as well as <i>Red/Sensei</i> - a dedicated LLM-powered digital assistant armed with the latest Red knowledge who speaks most human languages! It's also available <a href=https://ask.lang.red/assets/SKILL.md>as a skill</a> for external agents.
 </td>
   
 <td valign="top">
