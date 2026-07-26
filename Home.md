@@ -44,7 +44,7 @@ Red has a fast growing, diverse, and friendly global community.<br> Have a look 
 </td>
     
 <td valign="top">
-We have our own search engine indexing Red and Rebol data, as well as <i>Red/Sensei</i> - a dedicated LLM-powered digital assistant<sup>*</sup> armed with the latest Red knowledge who speaks most human languages!
+We have our own search engine indexing Red and Rebol data, as well as <i>Red/Sensei</i> - a dedicated LLM-powered digital assistant armed with the latest Red knowledge who speaks most human languages! It's also available [as a skill](https://ask.lang.red/assets/SKILL.md) for external agents.
 </td>
   
 <td valign="top">
@@ -54,8 +54,6 @@ Red’s ambitious goal is to build the world’s first full-stack language, from
 </tr>
 
 </table>
-
-<sup>*</sup>&ensp;Be aware please that the LLM is currently not specifically trained with Red knowledge, so it has a higher hallucination rate with Red than with commonly known programming languages. Given that, it is still a highly valuable tool when its limitations are acknowledged.
 
 
 ____
