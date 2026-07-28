@@ -8,8 +8,6 @@ Everything else happens on the library side — how the archive was compiled, an
 
 The library's *internals* can be arbitrary C++: templates, exceptions, RTTI, `std::` containers, global constructors, thread-local storage. That part is settled — the libraries listed at the bottom of this page were linked and run on all four supported targets. The constraints below concern **how the library is compiled** and **how its surface is shaped**, and there are only six of them.
 
-> **Availability:** static linking of C++ libraries is in the current development builds of the toolchain. Static linking of pure-C libraries shipped earlier and is unaffected by anything on this page.
-
 ## Requirements at a glance
 
 | | Requirement |
@@ -209,8 +207,6 @@ Static linking...
 ```
 
 Running it prints `median: 2.0`. That is one 213 KB `demo.exe` with a C++ standard library inside it and no sidecars.
-
-For a full Red (not Red/System) program, the same import lives in a `#system-global [...]` block and is reached through `routine!` wrappers — the compilation line is the same `-r -s`.
 
 ## 4. Windows / MSVC
 
