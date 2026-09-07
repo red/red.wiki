@@ -19,11 +19,10 @@
 * [Boleslav Březovský Blog](http://red.qyz.cz/)
 * [Red by Example](https://www.red-by-example.org/)
 
-### Docker
+### Containers
 
-* Offical: [Install Red in Cloud9 IDE](https://github.com/red/red/wiki/%5BDOC%5D-Install-Red-in-Cloud9-IDE)
-* [Run Red in various Docker](https://github.com/eranws/red-docker)
-* [Run Red in Debian Docker](https://github.com/dander/docker-red)
+* [Install Red in Cloud9 IDE (official)](https://github.com/red/red/wiki/%5BDOC%5D-Install-Red-in-Cloud9-IDE)
+* [Docker solutions by the community](https://github.com/red/red/wiki/%5BLINKS%5D-Unofficial-Red-images)
 
 ***
 For other categories of resources, see: [A list of resources for Red and Rebol programming langues](https://github.com/red/red/wiki/%5BLINKS%5D-Learning-resources)
